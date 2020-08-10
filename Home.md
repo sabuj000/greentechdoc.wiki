@@ -1,7 +1,7 @@
 Welcome to the **Greentechdoc** !
 
 # Introduction
-A knowledgeable wordsmith with a unique ability to combine technical know-how and effective written communication techniques. Reliable and professional writer with 7+ years of experience in the field.
+Greentechdoc is an initiative to enhance content automation and improve productivity using different tools and technologies.  
 
 ## Product Documentation
 1. [API Documentation](https://www.greentechdoc.com/api-documentation)
